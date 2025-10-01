@@ -38,7 +38,7 @@ const handleClick = () => {
       <img
         :src="url"
         :alt="alt"
-        :class="[styles.photo, { [styles.loaded]: imageLoaded }]"
+        :class="[styles.photo, { [styles.loaded as string]: imageLoaded }]"
         @load="handleImageLoad"
       />
     </template>
